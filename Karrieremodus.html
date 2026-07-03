@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EA FC 26 MANAGER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>EA FC 26 <span class="highlight-gold">MANAGER</span></h1>
+    </header>
+
+    <main id="game-container">
+
+        <section id="view-start" class="view active">
+            <h2>Wähle deinen Verein</h2>
+            <div class="team-grid" id="team-selection-container">
+                </div>
+        </section>
+
+        <section id="view-main" class="view hidden">
+            <div class="dashboard-header">
+                <h2 id="club-name-display">Mein Verein - Woche 1</h2>
+                <h3 id="budget-display" class="highlight-green">Budget: 50.0 Mio €</h3>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="panel actions-panel">
+                    <h3>Aktionen</h3>
+                    <button id="btn-next-week" class="btn btn-green">Nächste Woche simulieren</button>
+                    <button id="btn-emails" class="btn btn-blue">E-Mails prüfen</button>
+                    <button id="btn-transfers" class="btn btn-gold">Transfermarkt</button>
+                    <button id="btn-table" class="btn btn-gray">Tabelle ansehen</button>
+                </div>
+
+                <div class="panel squad-panel">
+                    <h3>Kader Status</h3>
+                    <ul id="squad-list">
+                        </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-emails" class="view hidden">
+            <h2>Postfach</h2>
+            <div id="email-list" class="list-container">
+                </div>
+            <button class="btn btn-gray btn-back">Zurück zum Menü</button>
+        </section>
+
+        <section id="view-transfers" class="view hidden">
+            <h2>Aktuelle Angebote</h2>
+            <div id="transfer-list" class="list-container">
+                </div>
+            <button class="btn btn-gray btn-back">Zurück zum Menü</button>
+        </section>
+
+        <section id="view-table" class="view hidden">
+            <h2>Ligatabelle</h2>
+            <div class="table-container">
+                <table id="league-table">
+                    <thead>
+                        <tr>
+                            <th>Pl.</th>
+                            <th>Verein</th>
+                            <th>Tore</th>
+                            <th>Pkt.</th>
+                        </tr>
+                    </thead>
+                    <tbody id="league-table-body">
+                        </tbody>
+                </table>
+            </div>
+            <button class="btn btn-gray btn-back" style="margin-top: 20px;">Zurück zum Menü</button>
+        </section>
+
+    </main>
+
+    </body>
+</html>
